@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 시대의 프로그래머 성장 로드맵</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #f8fafc;
+      font-family: Arial, "Malgun Gothic", sans-serif;
+      color: #1e293b;
+    }
+
+    .roadmap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 30px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+    }
+
+    .roadmap h1 {
+      margin: 0 0 30px;
+      font-size: 24px;
+    }
+
+    .roadmap-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .roadmap-list::before {
+      content: "";
+      position: absolute;
+      top: 20px;
+      bottom: 20px;
+      left: 19px;
+      width: 2px;
+      background: #cbd5e1;
+    }
+
+    .roadmap-item {
+      position: relative;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .step-number {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .step-content {
+      flex: 1;
+      padding: 18px 20px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      background: #ffffff;
+    }
+
+    .step-title {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .step-question {
+      margin-bottom: 12px;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    .step-description {
+      margin: 0;
+      color: #334155;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 12px;
+      }
+
+      .roadmap {
+        padding: 20px 14px;
+      }
+
+      .roadmap h1 {
+        font-size: 20px;
+      }
+
+      .step-content {
+        padding: 14px;
+      }
+
+      .step-title {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="roadmap">
+
+  <h1>AI 시대의 프로그래머 성장 로드맵</h1>
+
+  <div class="roadmap-list">
+
+    <div class="roadmap-item">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h2 class="step-title">문제 정의 능력</h2>
+        <div class="step-question">
+          무엇을 해결해야 하는가?
+        </div>
+        <p class="step-description">
+          요구사항 분석, 문제 분해, 비즈니스 규칙 이해
+        </p>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h2 class="step-title">프로세스 설계 능력</h2>
+        <div class="step-question">
+          어떤 순서와 조건으로 동작해야 하는가?
+        </div>
+        <p class="step-description">
+          순서도, 상태 다이어그램, 의사코드, 예외 흐름
+        </p>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h2 class="step-title">데이터 및 시스템 설계 능력</h2>
+        <div class="step-question">
+          어떤 구조로 데이터를 관리하고 시스템을 연결할 것인가?
+        </div>
+        <p class="step-description">
+          데이터 모델링, API, 아키텍처, 트랜잭션
+        </p>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h2 class="step-title">구현 능력</h2>
+        <div class="step-question">
+          설계한 로직을 어떻게 실제로 동작시킬 것인가?
+        </div>
+        <p class="step-description">
+          알고리즘, 자료구조, 객체지향, 디자인 패턴
+        </p>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="step-number">5</div>
+      <div class="step-content">
+        <h2 class="step-title">검증 및 최적화 능력</h2>
+        <div class="step-question">
+          정말 올바르게 동작하는가?
+        </div>
+        <p class="step-description">
+          테스트, 디버깅, 성능, 보안, 장애 대응
+        </p>
+      </div>
+    </div>
+
+    <div class="roadmap-item">
+      <div class="step-number">6</div>
+      <div class="step-content">
+        <h2 class="step-title">AI 협업 및 자동화 능력</h2>
+        <div class="step-question">
+          AI를 이용해 어떻게 생산성을 극대화할 것인가?
+        </div>
+        <p class="step-description">
+          AI 코딩, 코드 리뷰, 자동화, 결과 검증
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
